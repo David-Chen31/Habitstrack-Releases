@@ -4,6 +4,8 @@
 
 [下载最新版本](https://github.com/David-Chen31/Habitstrack-Releases/releases/latest) · [查看所有版本](https://github.com/David-Chen31/Habitstrack-Releases/releases)
 
+**开发者身份验证**　HabitTap（包名 `local.habitstrack.app`）已通过 [OPPO 开发者身份验证](https://open.oppomobile.com/documentation/page/info?id=13895)。在中国大陆，OPPO、小米、vivo 和荣耀支持验证结果互认。安装时，系统仍可能提示隐私或权限信息。
+
 ## 安装与更新
 
 1. 在正式版页面的 Assets 中下载 `Habitstrack.apk`，适用于 Android 8.0 及以上版本。
